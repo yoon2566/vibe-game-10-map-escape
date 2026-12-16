@@ -2,7 +2,7 @@
 
 매번 방 연결이 달라지는 꿈속을 탐험하는 게임입니다. AI 코딩 도구로 만들고 고친 2D 로그라이크 예시입니다.
 
-- 바로 하기: https://vibe-game-gallery.yoon2566.workers.dev/game-10
+- 바로 하기: https://yoon2566.github.io/vibe-game-10-map-escape/
 - 조작: WASD 이동 / 마우스·방향키 공격 / E 출구
 - 살펴볼 점: 무작위로 만들어지는 방 지도
 
